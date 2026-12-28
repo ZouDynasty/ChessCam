@@ -1,8 +1,6 @@
-certifi==2026.11.20
-charset-normalizer==3.5.3
-idna==3.22
 numpy==2.5.5
 opencv-python==5.1.0.95
 remotezip==0.12.6
-requests==2.34.2
-urllib3==2.8.1
+torch==2.16.0
+torchvision==0.29.2
+ultralytics==8.4.258

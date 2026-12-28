@@ -17,3 +17,8 @@ __pycache__/
 
 # ChessReD downloads (recreate with download_test_images.py)
 data/chessred/
+
+# Model weights and Ultralytics output
+*.pt
+weights/
+runs/
